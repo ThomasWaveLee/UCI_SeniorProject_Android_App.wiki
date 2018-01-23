@@ -1,7 +1,7 @@
 # Intro
 This project is based upon the CrazyFlie Android Client found [here](https://github.com/bitcraze/crazyflie-android-client). There are various problems with the version of the app that we branched off of. Most noticeably is the lack of clear app hierarchy. Unfortunately cleaning the whoel project is likely to waste too much time and we have currently opted not to clean it up.
 # Work Done
-## BLE Downlink / 1/15/2018
+## BLE Downlink - 1/15/2018
 The app brnahc that we started working on didn;t have BLE downlink written, so I implemented a rudimentary version. From what I can tell it works just fine.
 
 ## Updating to newer Crazyflie Java Lib - 1/22/2018

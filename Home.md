@@ -4,13 +4,13 @@ This project is based upon the CrazyFlie Android Client found [here](https://git
 
 The project is being worked on by four people:
 
-Paolo Caraos
+- Paolo Caraos
 
-Christopher Chan
+- Christopher Chan
 
-Thomas Lee
+- Thomas Lee
 
-Kevin Nguyen
+- Kevin Nguyen
 
 # Tasks
 Each member has their own responsibilities and keeps track of their progress of their multiple tasks in the following pages.

@@ -1,12 +1,14 @@
-Welcome to the UCI_SeniorProject_Android_App wiki!
+#Welcome to the UCI_SeniorProject_Android_App wiki!
 
 The project is being worked by four people:
 Paolo Caraos
 Christopher Chan
 Thomas Lee
 Kevin Nguyen
+
 # Tasks
-Each member has their own responsibilities and keeps track of their progress of their multiple tasks int he following pages:
+Each member has their own responsibilities and keeps track of their progress of their multiple tasks in the following pages.
+
 ##Paolo Caraos
 
 Mapping and Routing

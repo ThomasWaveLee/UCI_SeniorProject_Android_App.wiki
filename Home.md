@@ -9,7 +9,7 @@ Kevin Nguyen
 # Tasks
 Each member has their own responsibilities and keeps track of their progress of their multiple tasks in the following pages.
 
-##Paolo Caraos
+## Paolo Caraos
 
 Mapping and Routing
 

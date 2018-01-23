@@ -1,6 +1,8 @@
 # Welcome to the UCI_SeniorProject_Android_App wiki!
+# Intro
+This project is based upon the CrazyFlie Android Client found [here](https://github.com/bitcraze/crazyflie-android-client). There are various problems with the version of the app that we branched off of. Most noticeably is the lack of clear app hierarchy. Unfortunately cleaning the whole project is likely to waste too much time and we have currently opted not to clean it up.
 
-The project is being worked by four people:
+The project is being worked on by four people:
 Paolo Caraos
 Christopher Chan
 Thomas Lee

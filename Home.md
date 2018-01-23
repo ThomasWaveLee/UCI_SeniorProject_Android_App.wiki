@@ -1,4 +1,4 @@
-#Welcome to the UCI_SeniorProject_Android_App wiki!
+# Welcome to the UCI_SeniorProject_Android_App wiki!
 
 The project is being worked by four people:
 Paolo Caraos

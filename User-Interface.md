@@ -1,1 +1,7 @@
-# 2/1 Update
+# Work done
+
+## 2/2 Update
+I worked on merging Paolo's code with the map activity with mine. I also added another bar for users to adjust the speed of the drone. Thomas made an interface for manually sending commands to the drone, so I tried to make that as its own activity that will only be used for testing. However, the connection to the drone is lost when switching activities, so I am still looking into passing the PacketControl object between activities.
+
+## 1/26 Update
+I started working on creating the user interface on our Android app. I worked with BitCraze's crazyflie client app in which users manually control their drones with joysticks. I changed the layout of the app to be more minimal and look like the design we came up with in our project plan. I removed the joysticks and added a bar to control the distance the drone leads the user by.

@@ -29,7 +29,7 @@ Client/Phone-Side Tracking
 
 ## Kevin Nguyen
 
-UIX Design
+[User Interface](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/User-Interface)
 
 
 

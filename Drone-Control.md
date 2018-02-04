@@ -1,13 +1,13 @@
 # Intro
 This work is based off of the CrazyFlie Android Client and using it to communicate to the Crazyflie.
 # Work Done
-## BLE Downlink - 1/15/2018
-The app branch that we started working on didn;t have BLE downlink written, so I implemented a rudimentary version. From what I can tell it works just fine.
-
-## Updating to newer Crazyflie Java Lib - 1/22/2018
-On 1/22/2018 while looking for newer Crazyflie firmware I found that there was a more recent version of the Java library and worked to bring this  newer version into the project. There were some problems due to the Java library having been adapted to work with generic Java and not Android Java. The major issue was in the CrazyFlieUsbInterface interface. The base version used the javax.usb while Android uses android.hardware.usb. These conflicting classes required me to make a change in the interface. The fix may break the interface, but this is unknown since we are not using Usb connection and the fix was made to compile correctly.
+## Current Task
 
 ## HoverPacket - 1/23/2018
 Hover packet is implemented into the PacketControl class. We can now have the drone hover in place and move. Also implemented is a queue to tell  the drone where to move.
 
-## Current Task
+## Updating to newer Crazyflie Java Lib - 1/22/2018
+On 1/22/2018 while looking for newer Crazyflie firmware I found that there was a more recent version of the Java library and worked to bring this  newer version into the project. There were some problems due to the Java library having been adapted to work with generic Java and not Android Java. The major issue was in the CrazyFlieUsbInterface interface. The base version used the javax.usb while Android uses android.hardware.usb. These conflicting classes required me to make a change in the interface. The fix may break the interface, but this is unknown since we are not using Usb connection and the fix was made to compile correctly.
+
+## BLE Downlink - 1/15/2018
+The app branch that we started working on didn;t have BLE downlink written, so I implemented a rudimentary version. From what I can tell it works just fine.

@@ -1,0 +1,2 @@
+# Hover Packet movement tracker - 2/7/2018
+This is implemented through the MovementRecorder Class. This class and it's functions are called by the PacketController whenever it send a HoverPacket to the CrazyFlie during autonomous flight mode. It currently uses the HoverPacket's Vx/Vy and the global refresh rate of HoverPackets to calculate distance moved.

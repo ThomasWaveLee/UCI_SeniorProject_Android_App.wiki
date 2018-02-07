@@ -15,7 +15,7 @@ The project is being worked on by four people:
 # Tasks
 Each member has their own responsibilities and keeps track of their progress of their multiple tasks in the following pages.
 
-[Task Breakdown]()
+[Task Breakdown](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Task-Breakdown)
 
 ## Paolo Caraos
 

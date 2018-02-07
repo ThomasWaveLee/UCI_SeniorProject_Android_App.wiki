@@ -28,7 +28,7 @@ Client/Phone-Side Tracking
 ## Thomas Lee
 
 [Drone Control](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Drone-Control)
-[Phone-Side Drone Positioning]()
+[Phone-Side Drone Positioning](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Drone-Side-Positioning)
 
 ## Kevin Nguyen
 

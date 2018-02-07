@@ -1,0 +1,6 @@
+This page is for documenting the tasks each member has on a weekly basis:
+
+Week 1:
+|Chris |Paolo |Thomas |Kevin |
+|----- | ---- | ----- | ---- |
+|BLuetooth distance detection| Djikstra's routing | CrazyFlie research | UI design |

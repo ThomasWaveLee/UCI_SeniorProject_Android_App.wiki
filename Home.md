@@ -23,7 +23,7 @@ Mapping and Routing
 
 ## Christopher Chan
 
-Client/Phone-Side Tracking
+Phone-Side Client Tracking
 
 ## Thomas Lee
 

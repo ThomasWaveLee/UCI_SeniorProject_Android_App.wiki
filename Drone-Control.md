@@ -2,6 +2,7 @@
 This work is based off of the CrazyFlie Android Client and using it to communicate to the Crazyflie.
 # Work Done
 ## Current Task
+Progress halted as of 2/6/2018 to work on phone-side drone positioning.(Keeping track of where the phone believes the drone is at)
 
 ## HoverPacket - 1/23/2018
 Hover packet is implemented into the PacketControl class. We can now have the drone hover in place and move. Also implemented is a queue to tell  the drone where to move.

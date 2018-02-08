@@ -11,7 +11,7 @@ The project is being worked on by four people:
 - Thomas Lee
 
 - Kevin Nguyen
-
+__________________________________________
 # Tasks
 Each member has their own responsibilities and keeps track of their progress of their multiple tasks in the following pages.
 

@@ -8,6 +8,8 @@ Progress halted as of 2/6/2018 to work on phone-side drone positioning.(Keeping 
 ## HoverPacket - 1/23/2018
 Hover packet is implemented into the PacketControl class. We can now have the drone hover in place and move. Also implemented is a queue to tell  the drone where to move.
 
+The queue can be controlled by using PacketControl's goLeft/Right/Forward/Back methods. These methods can put a command into the queue to be sent. They have parameters for distance and velocity.
+
 
 [Demo of flight](http://www.youtube.com/watch?v=wyVse1KvvJg "")
 

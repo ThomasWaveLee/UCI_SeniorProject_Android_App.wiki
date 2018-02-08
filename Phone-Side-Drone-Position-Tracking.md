@@ -1,3 +1,22 @@
+# Implemented Class: MovementTracker
+## Members
+These members are to store position with relation to the map
+
+mXpos - stores X position
+
+mYpos - stores Y position
+
+mCurrentAngle - stores current angle
+
+## Methods
+incrementX - increments X
+
+incrementY - increments Y
+
+incrementAngle - increments angle
+
+incrementAll - increments X,Y,and angle
+________________________________________________________________
 # TODO
 ## Drone Side Positioning
 The drone has built-in position estimators, but i haven't been able to gather the data. I need to look into the values it generates and what they mean.

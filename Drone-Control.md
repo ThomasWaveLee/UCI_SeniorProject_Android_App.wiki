@@ -1,6 +1,35 @@
 # Intro
 This work is based off of the CrazyFlie Android Client and using it to communicate to the Crazyflie.
 __________________________________________
+# Implemented Class: PacketControl
+## Members 
+mVx - base set x velocity
+
+mVy - base set y velocity
+
+mYawRate - base set yaw rate
+
+mZdistance  - base z distance to hover at
+
+mCrazyFlie - pointer to connected crazyflie
+
+mControls - pointer to app's control settings
+
+mMovementRecorder - MovementTracker class to hold position values
+
+mQueue - queue that holds commands to be sent to the crazyflie
+
+## Methods
+goRight/Left/Forward/Back - commands to put into queue to be sent to crazyflie that control x/y position
+
+turnRight/left - commands to ave the crazyflie turn left or right
+
+liftoff - starts the packet sender thread to control the crazyflie
+
+land - turns off packet sender thread and has the crazyflie land
+
+incrementXDistance - increments mZdistance by parameter value. Alters height that the crazyflie attempts to hover at.
+__________________________________________
 # Work Done
 ## Current Task
 Progress halted as of 2/6/2018 to work on phone-side drone positioning.(Keeping track of where the phone believes the drone is at)

@@ -13,5 +13,6 @@ It currently uses the HoverPacket's Vx/Vy and the PacketController's gCommandRat
 
 This class and its values are to be used during map drawing to indicate where the drone is.
 
-Position Tracking Screenshot
-https://imgur.com/VmLSE3Y
+Position Tracking Screenshot:
+
+![alt text](https://imgur.com/VmLSE3Y "Sample Tracking")

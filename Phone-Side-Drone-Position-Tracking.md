@@ -12,3 +12,6 @@ This is implemented through the MovementRecorder Class. This class and its funct
 It currently uses the HoverPacket's Vx/Vy and the PacketController's gCommandRate to calculate distance moved.
 
 This class and its values are to be used during map drawing to indicate where the drone is.
+
+Position Tracking Screenshot
+https://imgur.com/VmLSE3Y

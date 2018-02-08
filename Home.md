@@ -29,7 +29,7 @@ Client/Phone-Side Tracking
 
 [Drone Control](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Drone-Control)
 
-[Phone-Side Drone Positioning](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Drone-Side-Positioning)
+[Phone-Side Drone Positioning](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Phone-Side-Drone-Position-Tracking)
 
 ## Kevin Nguyen
 

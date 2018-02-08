@@ -15,4 +15,6 @@ This class and its values are to be used during map drawing to indicate where th
 
 Position Tracking Screenshot:
 
+________________________________________
 ![Imgur](https://i.imgur.com/VmLSE3Y.png)
+_________________________________________

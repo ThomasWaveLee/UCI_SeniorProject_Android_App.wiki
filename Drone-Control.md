@@ -1,5 +1,6 @@
 # Intro
 This work is based off of the CrazyFlie Android Client and using it to communicate to the Crazyflie.
+__________________________________________
 # Work Done
 ## Current Task
 Progress halted as of 2/6/2018 to work on phone-side drone positioning.(Keeping track of where the phone believes the drone is at)

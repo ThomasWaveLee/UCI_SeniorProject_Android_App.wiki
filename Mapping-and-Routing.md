@@ -14,7 +14,7 @@ MappingThread.java - separate thread that updates the canvas
 Assumptions about the Map
 --------------------------------------------
 * All edges are straight. There are no curves or arcs.
-* All edges are on the same elevation. Edge weight does not consider incline.
+* All edges are on the same elevation. Edge weight does not consider incline/decline.
 
 
 2/8 - Graph Optimizations, Visual Representation

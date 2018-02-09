@@ -1,5 +1,15 @@
-#Updates
+Classes
+--------------------------------------------------
 
+Graph.java - contains graph computation algorithms, graphical representation, node coordinates. Each door, intersection, corridor will be converted to a node.
+
+Graph.Node.java - contains node information necessary for computing shortest path algorithm as well as coordinates
+
+Graph.Edge.java - contains information about the distance of an edge and the angle with respect to east
+
+MappingView.java - draws the visual representation of the graph on the Android canvas
+
+MappingThread.java - separate thread that updates the canvas
 
 
 2/8 - Graph Optimizations, Visual Representation

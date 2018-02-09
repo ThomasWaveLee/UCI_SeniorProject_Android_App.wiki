@@ -1,10 +1,17 @@
-2/8
+#Updates
 
+
+
+#2/8 - Graph Optimizations, Visual Representation
+---------------------------------------------------
 I am doing the visual representation of the map. I also optimized the djikstra's algorithm so that it uses an adjacency list instead of an adjacency matrix. This makes it also more compatible with other graph algorithms that we may need later.
 
+##MappingView.Java, MappingThread.java
 
-2/2
+#2/2 - Creating Graphical Representation
+--------------------------------------------
 
+##Graph.Java, Mapping Activity.Java
 I finished the graphical representation of a map and created a test map where the drone can fly. The algorithm in finding the routing is done. The final output of Graph.java is a string consisting of directions that the drone must take to reach the destination. Each direction is separated by a line break and has the following format.
 
 src -> dest : distance, angle

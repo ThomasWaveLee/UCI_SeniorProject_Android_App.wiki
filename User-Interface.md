@@ -2,8 +2,8 @@
 
 ## 2/9
 I added more customization to the app, with another bar for adjusting drone distance. There is also a toggle to reveal the hidden manual mode for testing purposes. I also connected the results from Paolo's mapping activity to the main activity to convert them into instructions for the CrazyFlie.
-![User Interface](https://i.imgur.com/z7P6mQA.png)
-![Hidden Manual Controls](https://i.imgur.com/GFyGQfN.png)
+
+![User Interface](https://i.imgur.com/pMUOns2.png)
 
 
 ## 2/2

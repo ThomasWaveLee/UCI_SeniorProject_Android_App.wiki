@@ -28,7 +28,7 @@ Updates
 
 I am doing the visual representation of the map. I also optimized the djikstra's algorithm so that it uses an adjacency list instead of an adjacency matrix. This makes it also more compatible with other graph algorithms that we may need later.
 
-Input format for calculating a route from src to dest is.
+Input format for calculating a route from src to dest is
 
 x,y
 

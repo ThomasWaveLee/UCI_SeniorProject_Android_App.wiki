@@ -2,12 +2,12 @@
 
 
 
-#2/8 - Graph Optimizations, Visual Representation
+2/8 - Graph Optimizations, Visual Representation
 ---------------------------------------------------
 I am doing the visual representation of the map. I also optimized the djikstra's algorithm so that it uses an adjacency list instead of an adjacency matrix. This makes it also more compatible with other graph algorithms that we may need later.
 
 
-#2/2 - Creating Graphical Representation
+2/2 - Creating Graphical Representation
 --------------------------------------------
 
 

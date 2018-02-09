@@ -1,0 +1,32 @@
+2/8
+
+I am doing the visual representation of the map. I also optimized the djikstra's algorithm so that it uses an adjacency list instead of an adjacency matrix. This makes it also more compatible with other graph algorithms that we may need later.
+
+
+2/2
+
+I finished the graphical representation of a map and created a test map where the drone can fly. The algorithm in finding the routing is done. The final output of Graph.java is a string consisting of directions that the drone must take to reach the destination. Each direction is separated by a line break and has the following format.
+
+src -> dest : distance, angle
+
+'src' is the source node. It's where the drone must be in order to properly take the direction
+'dest' is the destination node. It's where the direction will take the dron.
+'distance' refers to the distance needed to traverse. This is simply a numerical value. Its units are determined by the hardware.
+'angle' is the absolute direction in which the drone must fly. This angle is with respect to the East which means
+ 
+        East  -> 0 degrees
+        North -> 90 degrees
+        West  -> 180 degrees
+        South -> 270 degrees
+
+        Range: [0, 360)
+
+Test map:
+.....................................[E]...................
+......................................|....................
+.........................[C]---[B]---[D]...................
+................................|..........................
+...............................[A].........................
+
+
+There are still room for optimizations.

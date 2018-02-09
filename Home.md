@@ -23,7 +23,7 @@ Mapping and Routing
 
 ## Christopher Chan
 
-Phone-Side Client Tracking
+[Phone-Side Client Tracking](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Phone-Client-Interaction)
 
 
 ## Thomas Lee

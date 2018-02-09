@@ -1,3 +1,7 @@
+Purpose
+======================
+To calculate the quickest route from one point to another and return an output of strings that will command the CrazyFlie
+
 Classes
 =======================
 

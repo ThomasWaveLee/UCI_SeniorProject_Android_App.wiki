@@ -19,7 +19,7 @@ Each member has their own responsibilities and keeps track of their progress of 
 
 ## Paolo Caraos
 
-Mapping and Routing
+[Mapping and Routing](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Mapping-and-Routing)
 
 ## Christopher Chan
 

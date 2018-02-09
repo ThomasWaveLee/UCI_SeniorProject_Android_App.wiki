@@ -1,6 +1,7 @@
 Purpose
 ======================
-To calculate the quickest route from one point to another and return an output of strings that will command the CrazyFlie
+* To calculate the quickest route from one point to another taken via user input and return an output of strings that will command the CrazyFlie
+* To create a visual representation of the map
 
 Classes
 =======================

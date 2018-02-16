@@ -17,6 +17,8 @@ Each member has their own responsibilities and keeps track of their progress of 
 
 [Weekly Task Breakdown](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Weekly-Task-Breakdown)
 
+[Milestones]()
+
 ## Paolo Caraos
 
 [Mapping and Routing](https://github.com/ThomasWaveLee/UCI_SeniorProject_Android_App/wiki/Mapping-and-Routing)

@@ -1,6 +1,6 @@
 # Work updates
 
-##2/15
+## 2/15
 The instructions now work with commanding the Crazyflie. I added a "Go!" button that starts the route only once a route has been identified from Paolo's activity. I have also started to work on incorporating the phone's accelerometer to keep track of the user distance.
 
 ## 2/9

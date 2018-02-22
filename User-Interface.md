@@ -1,7 +1,10 @@
 # Work updates
 
+##2/15
+The instructions now work with commanding the Crazyflie. I added a "Go!" button that starts the route only once a route has been identified from Paolo's activity. I have also started to work on incorporating the phone's accelerometer to keep track of the user distance.
+
 ## 2/9
-I added more customization to the app, with another bar for adjusting drone distance. There is also a toggle to reveal the hidden manual mode for testing purposes. I also connected the results from Paolo's mapping activity to the main activity to convert them into instructions for the CrazyFlie.
+I added more customization to the app, with another bar for adjusting drone distance. There is also a toggle to reveal the hidden manual mode for testing purposes. I also connected the results from Paolo's mapping activity to the main activity to convert them into instructions for the Crazyflie.
 
 ![User Interface](https://i.imgur.com/pMUOns2.png)
 

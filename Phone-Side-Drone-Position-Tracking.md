@@ -25,6 +25,11 @@ The drone has built-in position estimators, but i haven't been able to gather th
 Waiting on Paolo to finish map drawing module to use phone position and drone position to display on map.
 ___________________________________________________________________
 # Completed Tasks
+## Integration with routing instructions - 2/21/2018
+Added routing based orientation to drone position updates.
+Cleaned up PacketControl liftoff() function to be more readable by abstracting packetSenderThread run() function.
+Added user position variables to MovementRecorder and changed implemented functions to specify Drone position.
+Added control loop for backtracking to user. Not implemented
 ## Hover Packet movement tracker - 2/7/2018
 This is implemented through the MovementRecorder Class. This class and its functions are called by the PacketControl whenever it sends a HoverPacket to the CrazyFlie during autonomous flight mode.
 

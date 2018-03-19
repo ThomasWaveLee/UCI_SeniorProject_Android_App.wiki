@@ -34,6 +34,9 @@ __________________________________________
 ## Current Task
 Progress halted as of 2/6/2018 to work on phone-side drone positioning.(Keeping track of where the phone believes the drone is at)
 
+## Debugging - 3/14/2018
+Some logic and calculations errors when creating commands of the drone, These errors caused the drone to turn too far and go off path.
+
 ## HoverPacket - 1/23/2018
 Hover packet is implemented into the PacketControl class. We can now have the drone hover in place and move. Also implemented is a queue to tell  the drone where to move.
 

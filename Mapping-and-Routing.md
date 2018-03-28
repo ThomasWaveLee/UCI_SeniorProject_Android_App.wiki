@@ -20,6 +20,9 @@ Assumptions about the Map
 ==================================
 * All edges are straight. There are no curves or arcs.
 * All edges are on the same elevation. Edge weight does not consider incline/decline.
+* Vertical mobility is not considered.
+* Small obstacles, such as book cases or tables, are omitted in the map.
+* The user will start at the first node of the map.
 
 Updates
 ==================

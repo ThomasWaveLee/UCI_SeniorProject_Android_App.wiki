@@ -50,3 +50,4 @@ On 1/22/2018 while looking for newer Crazyflie firmware I found that there was a
 
 ## BLE Downlink - 1/15/2018
 The app branch that we started working on didn't have BLE downlink written, so I implemented a rudimentary version. From what I can tell it works just fine. Changes are found in BLELink.java.
+The downlink isn't very useful because it takes several minutes to set-up. The average time measured is 7 minutes, This isn't reasonable because in a practical use case a user would take one or two minutes to read instructions and provide needed input.
